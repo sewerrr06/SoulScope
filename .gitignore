@@ -1,0 +1,9 @@
+.DS_Store
+*.csv
+*.log
+*.env
+probe/
+.build/
+*.app/
+*.dSYM/
+__pycache__/
